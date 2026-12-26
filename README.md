@@ -22,13 +22,13 @@ A simple command-line rent calculator built using **Python**. It calculates the 
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/your-repository-name.git
+   https://github.com/mehraaditya69/Simple-Rent-Calculator.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd your-repository-name
+   cd Simple-Rent-Calculator
    ```
 
 3. Run the program:
